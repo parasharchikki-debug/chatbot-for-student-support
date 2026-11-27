@@ -1,0 +1,101 @@
+# ===========================
+# FastAPI Backend
+# ===========================
+fastapi
+uvicorn[standard]
+python-multipart
+
+# ===========================
+# Database
+# ===========================
+sqlalchemy
+
+# ===========================
+# Authentication
+# ===========================
+passlib[bcrypt]
+python-jose[cryptography]
+bcrypt==4.0.1
+
+# ===========================
+# Environment Variables
+# ===========================
+python-dotenv
+
+# ===========================
+# Validation
+# ===========================
+pydantic[email]
+pydantic-settings
+
+# ===========================
+# LangChain
+# ===========================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-groq
+
+# ===========================
+# Embeddings
+# ===========================
+sentence-transformers
+huggingface-hub
+
+# ===========================
+# Vector Database
+# ===========================
+faiss-cpu
+
+# ===========================
+# Cloud LLM (Groq)
+# ===========================
+groq
+
+# ===========================
+# PDF & Document Loaders
+# ===========================
+pypdf
+unstructured
+python-docx
+
+# ===========================
+# Data Processing
+# ===========================
+numpy
+pandas
+
+# ===========================
+# Machine Learning
+# ===========================
+scikit-learn
+scipy
+
+# ===========================
+# Transformers
+# ===========================
+transformers
+accelerate
+tokenizers
+safetensors
+
+# ===========================
+# HTTP Requests
+# ===========================
+requests
+httpx
+
+# ===========================
+# Logging & Utilities
+# ===========================
+tqdm
+typing-extensions
+
+# ===========================
+# Optional (Development)
+# ===========================
+pytest
+black
+isort
